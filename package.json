@@ -1,0 +1,11 @@
+{
+  "name":"liubai",
+  "private":true,
+  "scripts":{
+    "build":"node ink/story/build.cjs",
+    "test":"node --test ink/story/journey.test.cjs ink/story/campaign.test.cjs",
+    "play":"node ink/story/playthrough.cjs",
+    "save-ink":"node ink/story/playthrough.cjs --save-ink"
+  },
+  "devDependencies":{"typescript":"5.9.3","playwright-core":"1.57.0"}
+}
